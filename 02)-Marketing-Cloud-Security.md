@@ -1,7 +1,5 @@
-### MC Security
-
-### Roles: 
-
+### Marketing Cloud Security
+ 
 **What are Roles?**
 
 Roles in marketing cloud control all the permissions a user has in the system (similar to profiles or perm sets in core SF). **There are three things a role controls access to: objects, actions on those objects and the application in which the actions are allowed in.** An example permission is the following:  
@@ -9,6 +7,8 @@ Roles in marketing cloud control all the permissions a user has in the system (s
 Object: Data Extension   
 Action: Deletion  
 Application: Email Studio   
+
+***
 
 **Role Access Checkboxes**
 
@@ -19,12 +19,15 @@ When you give users access to things via roles, you will see the following check
 
 If a checkbox is not specified the user may see the button, but no action can be taken. So basically it's like checking Deny, but the user will often still see an action as available when it isn't.  
 
+***
 
 **Role Assignments**  
 
 A role can be assigned to an individual user by business unit or to an entire business unit (and every user in that business unit inherits the role).  
 
-A user can be assigned multiple roles, unlike core SF you can assign as you need/want to.  
+A user can be assigned multiple roles, unlike core SF you can assign as you need/want to. 
+
+*** 
 
 **Additional Documentation**
 
