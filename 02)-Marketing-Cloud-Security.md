@@ -1,4 +1,14 @@
 ### Marketing Cloud Security
+
+***
+
+### Marketing Cloud Security Best Practices
+
+[Link to SF MC Security Suggestions](https://help.salesforce.com/s/articleView?id=sf.mc_overview_security_settings.htm&type=5) 
+
+***
+
+### Roles
  
 **What are Roles?**
 
