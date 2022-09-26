@@ -21,4 +21,17 @@ Set your UTM tagging structure (one time only), Apply to any journey with one cl
 
 5) **Marketing Attribution** - Enrich the attribution reports in Analytics 360 with Marketing Cloud engagement data, collected through the UTM parameters appended to your email links, to give you a more complete and accurate view of which channels and tactics lead to the best results.  
 
-6) **Audience Activation** - Create audiences in Analytics 360 based off of users’ rich web and app browsing behavior, then share and activate them directly through additional Marketing Cloud channels like email, SMS, or push notifications.
+6) **Audience Activation** - Create audiences in Analytics 360 based off of users’ rich web and app browsing behavior, then share and activate them directly through additional Marketing Cloud channels like email, SMS, or push notifications.  
+
+***
+
+### How to Setup GA 360 in MC  
+
+Make sure to do the following prior to attempting to trying to access or setup anything within Marketing Cloud for Google Analytics 360:    
+
+1) Make sure that your user has admin access to both Marketing Cloud and the Analytics 360 account and property. More permissions info [here](https://help.salesforce.com/s/articleView?id=sf.mc_gai_configure_user_permission.htm&type=5)  
+
+2) Make sure you've actually setup Google Analytics on your site you'd like to capture analytics for by following the instructions [here](https://support.google.com/analytics/answer/1008080?hl=en#zippy=%2Cin-this-article)  
+
+3) If you want to measure conversion and/or commerce info make sure to enable and setup ecommerce tracking via your Google Analytics 360 account and setup your site with it. More info [here](https://support.google.com/analytics/answer/1009612#zippy=%2Cin-this-article).  
+
