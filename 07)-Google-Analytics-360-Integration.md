@@ -65,3 +65,12 @@ Now that everything is setup, you just need to enable tracking on your journeys 
 
 And that's it, everything is now setup and you're done!
 
+***
+
+### Enable Audiences in Marketing Cloud  
+
+Once you have done the setup steps listed above this section, you can now setup audiences in Marketing Cloud so that you can take actionable steps with your customers based on their interactions with you site. Maybe you want to send follow up emails to consumers that left items in their carts? Maybe ask someone who ordered something to make sure they filled out a review? By setting up audiences you can take these actions in your MC Journeys.  
+
+To setup audiences, make sure to follow all of the steps outlined in [this trailhead](https://trailhead.salesforce.com/content/learn/modules/google-analytics-360-integration-for-marketing-cloud/set-up-analytics-360-audience-activation?trail_id=measure-your-marketing-impact&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator).  
+
+To use Audiences with Journey Builder in your Business Units, follow the [this trailhead](https://trailhead.salesforce.com/content/learn/modules/google-analytics-360-integration-for-marketing-cloud/explore-analytics-360-audience-activation?trail_id=measure-your-marketing-impact&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator) after you've done the one above!
