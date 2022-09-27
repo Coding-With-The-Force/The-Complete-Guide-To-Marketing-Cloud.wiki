@@ -4,7 +4,7 @@ The following are required to be able to use the Google Analytics 360 integratio
 
 1) Access/licenses to use Journey Builder within Marketing Cloud.  
 2) License's for Google Analytics 360 Integration within Marketing Cloud.  
-3) License's for Google Analytics 360 via the [Google Marketing Platform](https://marketingplatform.google.com/about/?visit_id=637997993217098237-3937765668&rd=1). THIS WILL ALSO WORK WITH THE FREE LICENSE VERSION OF GOOGLE ANALYTICS!  
+3) License's for Google Analytics 360 via the [Google Marketing Platform](https://marketingplatform.google.com/about/?visit_id=637997993217098237-3937765668&rd=1). **THIS WILL ALSO WORK WITH THE FREE LICENSE VERSION OF GOOGLE ANALYTICS!**  
 
 ***
 
@@ -53,5 +53,15 @@ With those terms in mind, you can now follow the instructions [outlined here](ht
 
 **Setup Your Measurement Strategy**  
 
+You'll want to measure the effectiveness of your journeys/campaigns, to do so we can setup tracking/measurement parameters! To set those tracking UTM (Urchin Tracking Module) parameters in MC, you can follow the instructions [outlined here](https://help.salesforce.com/s/articleView?id=sf.mc_gai_configure_parameters.htm&type=5).  
 
+**Enable Tracking on your Journeys**  
+
+Now that everything is setup, you just need to enable tracking on your journeys in MC. To do so, follow these steps:  
+
+1) Navigate to the journey you want to track in Journey Builder.  
+2) Go to the journey settings for that journey by clicking the settings icon.  
+3) To enable tracking for the journey, select the checkbox to Track links for all emails in this journey.  
+
+And that's it, everything is now setup and you're done!
 
