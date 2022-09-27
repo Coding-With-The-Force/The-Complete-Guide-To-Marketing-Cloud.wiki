@@ -67,7 +67,7 @@ And that's it, everything is now setup and you're done!
 
 ***
 
-### Enable Audiences in Marketing Cloud  
+### Enable GA 360 Audiences as Data Sources in Marketing Cloud  
 
 Once you have done the setup steps listed above this section, you can now setup audiences in Marketing Cloud so that you can take actionable steps with your customers based on their interactions with you site. Maybe you want to send follow up emails to consumers that left items in their carts? Maybe ask someone who ordered something to make sure they filled out a review? By setting up audiences you can take these actions in your MC Journeys.  
 
