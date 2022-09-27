@@ -4,7 +4,7 @@ The following are required to be able to use the Google Analytics 360 integratio
 
 1) Access/licenses to use Journey Builder within Marketing Cloud.  
 2) License's for Google Analytics 360 Integration within Marketing Cloud.  
-3) License's for Google Analytics 360 via the [Google Marketing Platform](https://marketingplatform.google.com/about/?visit_id=637997993217098237-3937765668&rd=1)  
+3) License's for Google Analytics 360 via the [Google Marketing Platform](https://marketingplatform.google.com/about/?visit_id=637997993217098237-3937765668&rd=1). THIS WILL ALSO WORK WITH THE FREE LICENSE VERSION OF GOOGLE ANALYTICS!  
 
 ***
 
@@ -25,7 +25,9 @@ Set your UTM tagging structure (one time only), Apply to any journey with one cl
 
 ***
 
-### How to Setup GA 360 in MC  
+### How to Setup GA 360 in MC
+
+**Prep Work**  
 
 Make sure to do the following prior to attempting to trying to access or setup anything within Marketing Cloud for Google Analytics 360:    
 
@@ -34,4 +36,22 @@ Make sure to do the following prior to attempting to trying to access or setup a
 2) Make sure you've actually setup Google Analytics on your site you'd like to capture analytics for by following the instructions [here](https://support.google.com/analytics/answer/1008080?hl=en#zippy=%2Cin-this-article)  
 
 3) If you want to measure conversion and/or commerce info make sure to enable and setup ecommerce tracking via your Google Analytics 360 account and setup your site with it. More info [here](https://support.google.com/analytics/answer/1009612#zippy=%2Cin-this-article).  
+
+**Link GA 360 to MC**  
+
+Follow the steps outlined in [this guide](https://help.salesforce.com/s/articleView?id=sf.mc_gai_link_to_google360.htm&type=5) to link GA 360 to MC  
+
+**Define Data Access**  
+
+Below is some terminology that's important to understand prior to defining data access for Google Analytics within MC:
+
+1) _**Accounts**_ represent the Analytics 360 product license for a company and access to the app.  
+2) _**Properties**_ are the data source(s) for an account (for example, website, mobile app).  
+3) _**Views**_ are the filtered or unfiltered reports based on property data (for example, all traffic to Salesforce.com; all traffic to Salesforce.com/marketingcloud).  
+
+With those terms in mind, you can now follow the instructions [outlined here](https://help.salesforce.com/s/articleView?id=sf.mc_gai_configure_accnt_prop_views.htm&type=5) to define your data access for GA in MC.  
+
+**Setup Your Measurement Strategy**  
+
+
 
