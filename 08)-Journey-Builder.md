@@ -20,7 +20,51 @@ This [Customer Journey Worksheet](https://a.sfdcstatic.com/content/dam/www/ocms/
 
 ***
 
+### Journey Builder Basics
 
+To get to Journey Builder, click the Journey Builder link in the top nav bar. If it's not available, you likely don't have permissions to access it or it has not been provisioned for your marketing cloud instance. Once you click the link you'll be presented with the journey builder dashboard, which has the following seven items in it:  
+
+1) **Journey Folders (left side of the dashboard)**: Store journeys in folders so they’re easy to find. You can organize your journeys immediately after creating and saving them, or you can add journeys to folders from the Journey Builder dashboard at any time.  
+2) **List of Journey**: View a list of all journeys or the journeys available within each folder. This list includes status, performance, and when the journey was last modified.  
+3) **Journey Search Bar**: Looks at journey titles and descriptions to help you find specific journeys.  
+4) **Create New Journey Button**: This is your starting point to create a new journey from scratch or a template.  
+5) **Entry Sources Top Tab Bar Item**: View the entry sources previously used for your journeys. Entry sources can be unique or shared among journeys. From here, you can also test, copy, or delete entry sources.  
+6) **Journey History Top Tab Bar Item**: Use the ContactID to view a contact’s path through a journey or journey version.  
+7) **Journey Templates Top Tab Bar Item**: Contains predefined, editable journeys that show in-context guidance based on common use cases and marketing best practices. Get a head start creating your journey with Journey Templates.  
+
+If you create a new journey or click on an existing journey to edit it, you'll be presented with the Journey Builder Canvas. The Journey Builder Canvas has 4 distinct areas:
+
+1) **Journey Title**: The first thing you notice is the title and a description of the journey you’re viewing. If you are creating a new journey, add a title and description here. You will also see which version of the journey you’re viewing. If there is more than one version, you can click to see other versions.
+
+2) **Entry Sources and Activities**:  
+     * Entry Source: This tells Journey Builder the data source for a particular journey. Entry sources include Data Extensions, API events, 
+       audiences, CloudPages, Salesforce data, or events. All journeys must begin with an entry source.
+
+     * Canvas Activities: These are available message actions, decision points, updates, or a combination of these elements that guide the 
+       customer journey until the customer reaches a goal or the endpoint of the journey.  
+
+     * Flow Control Activities: Flow control activities are how you manage your contact’s experience through the journey.  
+
+     * Customer Updates: This activity prompts the Marketing Cloud system to update a contact’s information in a data extension.  
+
+     * Sales & Service Cloud Activities: Use these activities to interact with Salesforce Sales & Service Cloud within Journey Builder. These 
+       activities are only available in accounts that have the Marketing Cloud Connector installed.  
+
+3) **Journey Canvas**: The Journey Canvas is where you drag and drop canvas activities to build the customer journey
+
+4) **Journey Builder Toolbar**: The toolbar shows the status of the journey you’re viewing. This is also where you manage the journey you’ve created.
+
+***
+
+### Single Send Journeys   
+
+Sometimes you only need to send a single message to your customer that requires no follow-up. This is where Single Send Journeys come in to play. 
+
+To find out more about single send journey's, check out the links below:  
+1) [What are single send journeys](https://help.salesforce.com/s/articleView?id=sf.mc_jb_manage_single_send.htm&type=5)  
+2) [How to create a single send Journey](https://help.salesforce.com/s/articleView?id=sf.mc_jb_create_single_send_journey.htm&type=5)
+
+***
 
 ### Other Resources  
 
