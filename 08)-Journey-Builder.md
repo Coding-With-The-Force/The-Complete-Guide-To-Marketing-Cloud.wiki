@@ -66,6 +66,10 @@ To find out more about single send journey's, check out the links below:
 
 ***
 
+### How to Practice Creating a Journey without a Marketing Cloud Instance:  
+
+You can practice creating a journey by following along with [this trailhead](https://trailhead.salesforce.com/content/learn/modules/quick-start-create-and-send-a-message-in-journey-builder/define-your-audience-and-message?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator). It gives you access to the [Marketing Cloud Journey Trailhead Simulator](https://dfc-data-production.s3.amazonaws.com/files/ti/thi/THI-000136/index.html). You can build out your own example Journey with it! 
+
 ### Other Resources  
 
 [What is Journey Builder?](https://www.salesforce.com/products/marketing-cloud/journey-management/)  
