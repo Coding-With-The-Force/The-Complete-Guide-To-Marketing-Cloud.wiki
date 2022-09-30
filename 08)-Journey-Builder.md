@@ -56,6 +56,16 @@ If you create a new journey or click on an existing journey to edit it, you'll b
 
 ***
 
+### Entry Sources
+
+Every Journey must have one (and only one) entry source selected from it. These entry sources are what feed the relevant consumer/contact data into the journey. The two most common types of Entry Sources are Data Extensions or Events.
+
+**Data Extensions** - A data extension entry source in Journey Builder takes an existing data extension from Email Studio or Contact Builder, or a List from MobileConnect, and places customers into the journey according to a schedule. If your data is stored in multiple data extensions, you can create a single data extension using a query. Queries can be created in Automation Studio using the [SQL Query Activity](http://help.marketingcloud.com/en/documentation/automation_studio/using_automation_studio_activities/using_the_query_activity/).   
+
+**Events** - An entry event requires some change in customer data that triggers an evaluation of that contact for inclusion in the journey. These events can be anything from API events to changes in your data in Sales or Service cloud. 
+
+***
+
 ### Single Send Journeys   
 
 Sometimes you only need to send a single message to your customer that requires no follow-up. This is where Single Send Journeys come in to play. 
