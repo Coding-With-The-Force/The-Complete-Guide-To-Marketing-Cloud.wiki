@@ -124,6 +124,18 @@ You may decide after using your journey for awhile that you'd like to update it,
 
 ***
 
+### Path Optimizer  
+
+Path optimizer is a tool you can use inside Journey builder to test up to 10 different varieties of message sends to consumers (unlike [A/B Testing](https://help.salesforce.com/s/articleView?id=sf.mc_es_ab_testing.htm&type=5) which can only test 2 varieties). Also, at the end of a specified period of time it will give you statistics to prove which path was most successful! To read more about how to setup path optimizer in a journey builder journey [check out the following help doc](https://help.salesforce.com/s/articleView?id=sf.mc_jb_path_optimizer_test_activity.htm&type=5).  
+
+*** 
+
+### Einstein Send Time Optimizer (You must have Marketing Cloud Einstein for Corporate, Enterprise, or Pro edition accounts to use this feature) 
+
+Have you ever wondered what exact day and time would lead to the highest open rate for each individual contact? Einstein Send Time Optimizer uses machine learning to aggregate data about your contacts and make the best guess as to when that time would be. You can use it in your journeys by just dragging and dropping the node immediately before a message send node on the canvas. [More info on how to use this feature here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_einstein_sto.htm&type=5)
+
+***
+
 ### How to Practice Creating a Journey without a Marketing Cloud Instance:  
 
 You can practice creating a journey by following along with [this trailhead](https://trailhead.salesforce.com/content/learn/modules/quick-start-create-and-send-a-message-in-journey-builder/define-your-audience-and-message?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator). It gives you access to the [Marketing Cloud Journey Trailhead Simulator](https://dfc-data-production.s3.amazonaws.com/files/ti/thi/THI-000136/index.html). You can build out your own example Journey with it! 
