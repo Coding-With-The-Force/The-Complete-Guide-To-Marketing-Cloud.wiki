@@ -100,9 +100,27 @@ When you have a new customer you often have a lot to say, so much so in fact tha
 
 ***
 
+### Validating your Journey's  
+
+To make sure that all of the configuration for your Journey is correct and isn't missing anything, you should run the validation tool to ensure nothing will break when your journey is activated (this is actually run, no matter what when you attempt to activate a journey, but you can manually run it to). To find out more about the journey validation tool [check out the help doc articles here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_validate_your_journey.htm&type=5).  
+
+***
+
 ### Testing your Journey's  
 
 Testing your Journey's after you've set them up is extremely important so that you can ensure that the right things will be sent out to the right people. This is different from Journey validations, which is done automatically upon the activation of your journey. To find out more about how to test your journey's in Marketing Cloud, [check out the help doc articles here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_journey_testing.htm&type=5)
+
+***
+
+### Creating new Versions of a Journey
+
+You may decide after using your journey for awhile that you'd like to update it, maybe you want some more decision splits or to update the filters on your entry source. To do so you can create a new version of your journey, [which you can read about more here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_journey_versions.htm&type=5). However there are a few things you should take note of when creating new journey versions:  
+
+1) Only one version can be active at a time. A journey version is a draft until it is activated. Only one journey version can be active at a time, and only an active journey can receive new contacts through the entry source. Once a version is active, you cannot modify or edit entry sources or activities on the canvas. To make changes, create another version.  
+
+2) Contacts that exited a previous version of the new journey can move to a new version. Contacts moving through the previous version of the journey don't automatically move to the new version. The previous version remains active until all contacts exit that version.  
+
+3) Don’t stop a running journey. You can create drafts from an inactive or stopped journey, but inactive or stopped journeys cannot be restarted or relaunched. A stopped journey immediately halts the activities and ejects all the contacts in the journey.  
 
 ***
 
