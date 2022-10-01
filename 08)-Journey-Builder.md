@@ -128,9 +128,13 @@ You may decide after using your journey for awhile that you'd like to update it,
 
 Path optimizer is a tool you can use inside Journey builder to test up to 10 different varieties of message sends to consumers (unlike [A/B Testing](https://help.salesforce.com/s/articleView?id=sf.mc_es_ab_testing.htm&type=5) which can only test 2 varieties). Also, at the end of a specified period of time it will give you statistics to prove which path was most successful! To read more about how to setup path optimizer in a journey builder journey [check out the following help doc](https://help.salesforce.com/s/articleView?id=sf.mc_jb_path_optimizer_test_activity.htm&type=5).  
 
+[A good trailhead describing how to set this up is here](https://trailhead.salesforce.com/content/learn/modules/path-optimizer-in-journey-builder/create-a-path-optimizer-activity?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator).   
+
 *** 
 
-### Einstein Send Time Optimizer (You must have Marketing Cloud Einstein for Corporate, Enterprise, or Pro edition accounts to use this feature) 
+### Einstein Send Time Optimizer  
+
+* You must have Marketing Cloud Einstein for Corporate, Enterprise, or Pro edition accounts to use this feature 
 
 Have you ever wondered what exact day and time would lead to the highest open rate for each individual contact? Einstein Send Time Optimizer uses machine learning to aggregate data about your contacts and make the best guess as to when that time would be. You can use it in your journeys by just dragging and dropping the node immediately before a message send node on the canvas. [More info on how to use this feature here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_einstein_sto.htm&type=5)
 
