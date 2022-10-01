@@ -66,6 +66,24 @@ Every Journey must have one (and only one) entry source selected from it. These 
 
 ***
 
+### Journey Templates  
+
+Lots of Journey's are very similar in nature, but just have small tweaks you may want to make with them. Using Journey Templates can make things quite a bit easier when setting up a brand new journey. To learn how to use or setup a journey template, check out [this help doc link](https://help.salesforce.com/s/articleView?id=sf.mc_jb_journey_templates.htm&type=5).  
+
+The default Salesforce built Journey Templates are listed below:  
+
+* Abandoned Cart - Everyday Purchase  
+* Abandoned Cart - Significant Purchase  
+* Anniversary Send  
+* Birthday Journey with Coupon  
+* Event Follow-up  
+* Welcome Journey  
+* Welcome Journey with Engagement  
+* Behavioral Targeting with Audience Studio  
+* Re-engagement  
+
+***
+
 ### Single Send Journeys   
 
 Sometimes you only need to send a single message to your customer that requires no follow-up. This is where Single Send Journeys come in to play. 
