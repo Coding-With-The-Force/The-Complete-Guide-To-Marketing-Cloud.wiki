@@ -100,6 +100,12 @@ When you have a new customer you often have a lot to say, so much so in fact tha
 
 ***
 
+### Testing your Journey's  
+
+Testing your Journey's after you've set them up is extremely important so that you can ensure that the right things will be sent out to the right people. This is different from Journey validations, which is done automatically upon the activation of your journey. To find out more about how to test your journey's in Marketing Cloud, [check out the help doc articles here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_journey_testing.htm&type=5)
+
+***
+
 ### How to Practice Creating a Journey without a Marketing Cloud Instance:  
 
 You can practice creating a journey by following along with [this trailhead](https://trailhead.salesforce.com/content/learn/modules/quick-start-create-and-send-a-message-in-journey-builder/define-your-audience-and-message?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator). It gives you access to the [Marketing Cloud Journey Trailhead Simulator](https://dfc-data-production.s3.amazonaws.com/files/ti/thi/THI-000136/index.html). You can build out your own example Journey with it! 
