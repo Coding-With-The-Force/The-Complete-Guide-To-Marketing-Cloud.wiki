@@ -140,6 +140,19 @@ Have you ever wondered what exact day and time would lead to the highest open ra
 
 ***
 
+### Reporting on Journeys  
+
+Everybody likes reports, especially on Journeys! You can check out the most relevant information on how to setup reporting for Journeys below:  
+
+1) [Getting Started With Reporting in Marketing Cloud](https://help.salesforce.com/s/articleView?id=sf.mc_re_reports.htm&type=5)  
+2) [Creating Standard Reports](https://help.salesforce.com/s/articleView?id=sf.mc_re_create_a_report.htm&type=5)  
+3) [Creating Journey Builder Send Summary Reports](https://help.salesforce.com/s/articleView?id=sf.mc_re_journey_builder_email_send_summary_report.htm&type=5)  
+4) [Creating Journey Builder Email Sends By Day Reports](https://help.salesforce.com/s/articleView?id=sf.mc_re_journey_builder_email_sends_by_day_report.htm&type=5)  
+5) [Viewing Journey History Reports](https://help.salesforce.com/s/articleView?id=sf.mc_jb_journey_history.htm&type=5)  
+6) [The Journey Analytics Dashboard](https://help.salesforce.com/s/articleView?id=sf.mc_jb_use_analytics_dashboard.htm&type=5)(only for use with the Google Analytics 360 plugin)  
+
+***
+
 ### How to Practice Creating a Journey without a Marketing Cloud Instance:  
 
 You can practice creating a journey by following along with [this trailhead](https://trailhead.salesforce.com/content/learn/modules/quick-start-create-and-send-a-message-in-journey-builder/define-your-audience-and-message?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator). It gives you access to the [Marketing Cloud Journey Trailhead Simulator](https://dfc-data-production.s3.amazonaws.com/files/ti/thi/THI-000136/index.html). You can build out your own example Journey with it! 
@@ -149,4 +162,5 @@ You can practice creating a journey by following along with [this trailhead](htt
 ### Other Resources  
 
 [What is Journey Builder?](https://www.salesforce.com/products/marketing-cloud/journey-management/)  
-[Journey Mapping Resources/Examples](https://www.salesforce.com/products/marketing-cloud/resources/customer-journey-map-examples/)  
+[Journey Mapping Resources/Examples](https://www.salesforce.com/products/marketing-cloud/resources/customer-journey-map-examples/)   
+[The most comprehensive Journey Builder Trailhead Trail](https://trailhead.salesforce.com/content/learn/trails/manage-campaigns-with-journey-builder?trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator)
