@@ -153,6 +153,15 @@ Everybody likes reports, especially on Journeys! You can check out the most rele
 
 ***
 
+### Organizing Journeys  
+
+You can organize your Journey's in each Business Unit within your marketing cloud instance by using Tags and Folders. Tags help make searching for journeys easier via the search bar, and folders make grouping like journeys together easier, in turn, making journeys easier to find.  
+
+[How to Tag a Journey](https://help.salesforce.com/s/articleView?id=sf.mc_jb_tag_journey.htm&type=5)  
+[How to Create and Manage Journey Folders](https://help.salesforce.com/s/articleView?id=sf.mc_jb_organize_your_journeys.htm&type=5)  
+
+***
+
 ### How to Practice Creating a Journey without a Marketing Cloud Instance:  
 
 You can practice creating a journey by following along with [this trailhead](https://trailhead.salesforce.com/content/learn/modules/quick-start-create-and-send-a-message-in-journey-builder/define-your-audience-and-message?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator). It gives you access to the [Marketing Cloud Journey Trailhead Simulator](https://dfc-data-production.s3.amazonaws.com/files/ti/thi/THI-000136/index.html). You can build out your own example Journey with it! 
