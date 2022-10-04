@@ -56,3 +56,19 @@ A user can be assigned multiple roles, unlike core SF you can assign as you need
 
 For more info on how to assign roles, check out [the help docs here](https://help.salesforce.com/s/articleView?id=sf.mc_overview_roles_assign_a_role_users_screen.htm&type=5)
 
+***  
+
+### SSO Authentication
+
+If you would like to use SSO to authenticate your users into Marketing Cloud (like via Okta or Ping Identity) you can do so. You can setup a different SSO for each tenant (business unit) or you can set one up for all business units to use.  
+
+More instructions on how to set this up [in the help docs here](https://help.salesforce.com/s/articleView?id=sf.mc_overview_single_sign_on_authentication_via_saml_2.htm&type=5).
+
+*** 
+
+### User Preferences  
+
+Every user can adjust their individual Marketing Cloud preferences, to do so you just need to click your username in the top right corner of the screen and click the "Cloud Preference" link in the drop down list that appears under your username. Once you are redirected, make sure that the "User Settings" tab at the top left is selected. This area will allow users to edit their display name, replay email address, time zone, culture code, etc.  
+
+In "Cloud Preference" area there is also a "Default Login Preference" tab at the top of the screen. If you would like to change the default app that marketing cloud loads for you on login, you can do so here. 
+
