@@ -37,6 +37,8 @@ Navigate to Setup -> Company Settings -> Account Settings once here you can upda
 
 Here you can also setup your default reply email address as well as your default email address display name. Be careful what you place here as it will become accessible to everyone.
 
+You can also setup default headers and footers for your emails here.
+
 ***
 
 ### Alert Manager  
