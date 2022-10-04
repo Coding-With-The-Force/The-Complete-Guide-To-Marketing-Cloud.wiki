@@ -80,7 +80,11 @@ Once you have a decent understanding of those libraries and how they function yo
 
 There's also a GitHub repo with a decent example [located here](https://github.com/salesforce-marketingcloud/sfmc-example-jb-custom-activity)  
 
-Additionally a helpful SF Dev video walking you through the process exists here: [Custom Activities Dev Walkthrough Video](https://youtu.be/Naa31iOZFlI)  
+Additionally a helpful SF Dev video walking you through the process exists here: [Custom Activities Dev Walkthrough Video](https://youtu.be/Naa31iOZFlI)   
+
+Good debugging tips exist in [this trailhead](https://trailhead.salesforce.com/content/learn/modules/custom-activities-in-journey-builder/troubleshoot-your-custom-activity?trail_id=manage-campaigns-with-journey-builder&trailmix_creator_id=kristinabereza&trailmix_slug=marketing-cloud-administrator) if you're having issues with your custom activity after building it and installing it as a package in your MC org.  
+
+It goes without saying, but always make sure to heavily test your custom activity prior to utilizing it with customers in a journey.  
 
 ***
 
