@@ -47,6 +47,20 @@ To make sure you are alerted whenever a journey or script breaks among many othe
 
 ***
 
+### Business Units  
+
+**Who can use Business Units?** - First thing's first, Business Units are only available if you're on an Enterprise 2.0 tenant. So if you're not, you won't be able to configure business units in your Marketing Cloud instance.  
+
+**What are Business Units?** - Business units control access to information and sharing of information throughout Marketing Cloud. For example, a company with multiple divisions or brands can create a business unit for each brand, so that users within that business unit can access only their brand-specific content. You can then use user roles and permissions to control what users can do within a business unit. [More info on business units in the help doc here](https://help.salesforce.com/s/articleView?id=sf.mc_es_business_units.htm&type=5).    
+
+**Handling Business Unit Contact Unsubscribes** - Each business unit has two options when setting them up for what happens when a contact unsubscribes from emails. They can either have the contact only unsub from their business unit, or have the contact unsub from all business units. You can [read more about it in the help doc here](https://help.salesforce.com/s/articleView?id=sf.mc_es_unsubscribe_settings.htm&type=5).  
+
+**How to setup Business Units** - To create a business unit, go to **_Setup -> Business Units_** and then click the "Create" button on the page presented to you. You can then fill out the basic information about that business unit.  
+
+**How to Assign Users to Business Units** - Go to **_Setup -> Users_** then select a user (or users) via the list view presented to you and click the "Manage Business Units" button at the top of the list view to assign that user(s) to business units. [Information/Instructions on how to view all users in a business unit here](https://help.salesforce.com/s/articleView?id=sf.mc_es_view_users.htm&type=5).   
+
+***
+
 ### Marketing Cloud Navigation
 
 **Calendar Link** - This link at the top left of the page links to a calendar of all your past and future email sends. 
