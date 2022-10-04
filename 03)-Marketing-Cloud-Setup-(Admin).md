@@ -39,6 +39,12 @@ Here you can also setup your default reply email address as well as your default
 
 ***
 
+### Alert Manager  
+
+To make sure you are alerted whenever a journey or script breaks among many other things, make sure to go to the alert manager and setup an inbox to receive alerts when things fail. You can set this up by going to Setup -> Company Settings -> Alert Manager and selecting an email address to send the alerts to.  
+
+***
+
 ### Marketing Cloud Navigation
 
 **Calendar Link** - This link at the top left of the page links to a calendar of all your past and future email sends. 
