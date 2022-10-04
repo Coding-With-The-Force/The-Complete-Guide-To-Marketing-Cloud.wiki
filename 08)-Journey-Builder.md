@@ -66,6 +66,24 @@ Every Journey must have one (and only one) entry source selected from it. These 
 
 ***
 
+### Custom Activities  
+
+Journey Builder has a ton of out of the box activities that can cover most scenarios ([you can read about all of them more here](https://help.salesforce.com/s/articleView?id=sf.mc_jb_canvas_activities.htm&type=5)), however, there are some scenarios when you may want activities to occur on a proprietary system (an internal db) or just somewhere not supported by out of the box activities. In these cases, custom activities will need to be built.  
+
+To build a custom activity you need to be knowledgeable in the following areas:  
+
+1) [RequireJS](https://requirejs.org/) (a JavaScript module and file loader)  
+2) [jQuery](https://jquery.com/)  
+3) [PostMonger](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/using-postmonger.html) (a JS events framework)  
+
+Once you have a decent understanding of those libraries and how they function you can use the following guide to build out your custom activity: [Custom Activities Developer Guide](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/creating-activities.html)  
+
+There's also a GitHub repo with a decent example [located here](https://github.com/salesforce-marketingcloud/sfmc-example-jb-custom-activity)  
+
+Additionally a helpful SF Dev video walking you through the process exists here: [Custom Activities Dev Walkthrough Video](https://youtu.be/Naa31iOZFlI)  
+
+***
+
 ### Journey Templates  
 
 Lots of Journey's are very similar in nature, but just have small tweaks you may want to make with them. Using Journey Templates can make things quite a bit easier when setting up a brand new journey. To learn how to use or setup a journey template, check out [this help doc link](https://help.salesforce.com/s/articleView?id=sf.mc_jb_journey_templates.htm&type=5).  
