@@ -13,3 +13,4 @@ Before you send out an email, it's in your best interest to run the [content det
 
 To run the tool, you need to be in Email Studio and on the Content tab, then, click the drop down next to the email that you would like to run content detective on and you should see an option for "Content Detective" in the list that displays. Check out the image below for more info:  
 
+![content detective example](https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/blob/main/images/ContentDetective.JPG)
