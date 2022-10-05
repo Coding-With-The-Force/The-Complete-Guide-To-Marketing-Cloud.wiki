@@ -1,3 +1,19 @@
 ### Preparing Your Account for Email Sends  
 
-I could go in great detail here, but [this help article basically explains it all.](https://help.salesforce.com/s/articleView?id=sf.mc_es_get_started_checklist_for_email_studio.htm&type=5) Make sure to check it out and follow the suggestions in it!
+I could go in great detail here, but [this help article basically explains it all.](https://help.salesforce.com/s/articleView?id=sf.mc_es_get_started_checklist_for_email_studio.htm&type=5) Make sure to check it out and follow the suggestions in it!  
+
+***  
+
+### Email Tracking  
+
+When you're in Email Studio, there should be a "Tracking" tab up on the top tab bar. If you hover over that tab you should see a drop down with a link that says "Sends". Click that "Sends" link so that you can check out the tracking on your email sends. Next you'll want to click an email to take a look at how your consumers interacted with that email. You can view things like unique opens, unique clicks, unsubscribes, delivery rate, forwards, and what links were clicked.  
+
+Emails are only listed as "Delivered" in these tracking reports when they didn't bounce.  
+
+One incredibly important thing here is to make sure that you group send tracking data into folders consistently. If you don't, things can get really unruly really fast. This data is retained forever. You wanna keep someone on top of it.  
+
+The tracking is done via tracking pixels that are placed in your emails by Marketing Cloud, however there are some interesting things to know about this tracking pixel:  
+
+1) If a user turns off images on your email, it is not counted as being opened, just as being clicked.  
+2) If you use HTML Paste when create emails/templates you are prompted to add the tracking pixel code. If you don't, your sends won't be tracked.  
+
