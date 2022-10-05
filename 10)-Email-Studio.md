@@ -12,8 +12,9 @@ Emails are only listed as "Delivered" in these tracking reports when they didn't
 
 One incredibly important thing here is to make sure that you group send tracking data into folders consistently. If you don't, things can get really unruly really fast. This data is retained forever. You wanna keep someone on top of it.  
 
-The tracking is done via tracking pixels that are placed in your emails by Marketing Cloud, however there are some interesting things to know about this tracking pixel:  
+The tracking is done via tracking pixels (1x1 transparent GIF images) that are placed in your emails by Marketing Cloud, however there are some interesting things to know about this tracking pixel:  
 
 1) If a user turns off images on your email, it is not counted as being opened, just as being clicked.  
 2) If you use HTML Paste when create emails/templates you are prompted to add the tracking pixel code. If you don't, your sends won't be tracked.  
 
+This covers the basics, but there's like so much more you can do with tracking in Email Studio. You can [check out this help doc to read all about it](https://help.salesforce.com/s/articleView?id=sf.mc_es_tracking_overview.htm&type=5).   
