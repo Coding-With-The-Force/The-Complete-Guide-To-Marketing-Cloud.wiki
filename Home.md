@@ -1,1 +1,31 @@
-Welcome to the Marketing-Cloud-Admin-Exam-Guide wiki!
+### What Is This Wiki?
+
+This wiki hopes to simplify studying for the Marketing Cloud Admin exam. There is so much you could study for this exam and I want to not only make it easier to prepare for, but make it easier for you get the core Marketing Cloud Admin fundamentals so that you can be successful in an MC admin role!  
+
+The only resource outside of this guide or trailhead that I would recommend is the book [Automating Salesforce Marketing Cloud](https://amzn.to/3rStmUB). So check it out, it's got a ton of really useful info!
+
+***
+
+
+### Table of Contents:
+
+1) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/01)-Suggested-Learning-Material-to-Prepare-for-Exam" target="_blank">Suggested Learning Material to Prep for the Exam</a>   
+2) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/02)-Marketing-Cloud-Products-and-their-Buckets" target="_blank">Marketing Cloud Products and their Buckets</a> 
+3) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/03)-Marketing-Cloud-Team-Governance-and-Strategy" target="_blank">Marketing Cloud Team Governance and Strategy</a>
+4) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/04)-Email-Messaging-Best-Practices" target="_blank">The Email Messaging Best Practices</a>
+5) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/05)-Marketing-Cloud-Security-and-User-Preferences" target="_blank">Marketing Cloud Security and User Preferences</a>
+6) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/06)-Marketing-Cloud-Setup-(Admin)" target="_blank">Marketing Cloud Setup (Admin)</a>    
+7) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/07)-Marketing-Intelligence-(Datorama)" target="_blank">Marketing Intelligence (Datorama)</a>  
+8) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/08)-Google-Analytics-360-Integration" target="_blank">Google Analytics 360 Integration</a>
+9) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/09)-Journey-Builder" target="_blank">Journey Builder</a>  
+10) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/10)-Email-Studio" target="_blank">Email Studio</a>  
+11) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/11)-Automation-Studio" target="_blank">Automation Studio</a> 
+12) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/12)-CloudPages" target="_blank">CloudPages</a>  
+13) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/13)-Reporting-and-Analytics-Builder" target="_blank">Reporting and Analytics Builder</a> 
+14) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/14)-Marketing-Cloud-Connect" target="_blank">Marketing Cloud Connect</a>
+
+***
+
+### Submitting Wiki Feedback
+
+If you believe there is any information missing from this guide or that it needs more info in certain places, please submit an [issue on this repo here](https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/issues) and I'll add it ASAP!
