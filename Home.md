@@ -3,7 +3,7 @@
 This wiki hopes to simplify studying for the Marketing Cloud Admin exam. There is so much you could study for this exam and I want to not only make it easier to prepare for, but make it easier for you get the core Marketing Cloud Admin fundamentals so that you can be successful in an MC admin role!  
 
 The only resources outside of this guide I would recommend are the following: 
-1) This [Marketing Cloud Admin Trailmix](https://trailhead.salesforce.com/users/kristinabereza/trailmixes/marketing-cloud-administrator), however, as much as I appreciate them trailheads are bogged down with tons of useless marketing garbage. I stripped out literally tens of thousands of words from them to make this much more compact guide 
+1) This [Marketing Cloud Admin Trailmix](https://trailhead.salesforce.com/users/kristinabereza/trailmixes/marketing-cloud-administrator), however, as much as I appreciate them, trailheads are bogged down with tons of useless marketing garbage. I stripped out literally tens of thousands of words from them to make this much more compact guide 
 2) The book [Automating Salesforce Marketing Cloud](https://amzn.to/3rStmUB). It's got a ton of really useful info in it. If you are actually implementing Marketing Cloud, you should read this for sure.
 
 ***
