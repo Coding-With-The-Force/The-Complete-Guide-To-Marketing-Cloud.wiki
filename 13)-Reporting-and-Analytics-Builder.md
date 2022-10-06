@@ -1,6 +1,12 @@
 ### Reports in Analytics Studio  
 
-Oh you wanna make reports bruh? No problemo, just hover over the "Analytics Builder" button in the top bar of the Marketing Cloud Dashboard and select the "Reports" option from the drop down list of links. Once you're there you'll click the "View Catalog" button to view the list of all the reports available to you.  
+Oh you wanna make reports bruh? No problemo, just hover over the "Analytics Builder" button in the top bar of the Marketing Cloud Dashboard and select the "Reports" option from the drop down list of links.  
+
+![Analytics Builder Link](https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/blob/main/images/AnalyticsBuilder.JPG)  
+
+Once you're there you'll click the "View Catalog" button to view the list of all the reports available to you.   
+
+![View Report Catalog](https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/blob/main/images/CreateReport.JPG) 
 
 Once you've found a report you'd like to create from the Catalog of reports, click the create button next to it. You'll then be able to setup everything for your report. Once you've setup your report you can email, FTP, download or snapshot the report, you can also schedule your report to be run automatically by clicking the calendar icon at the top right of the report.  
 
