@@ -1,0 +1,1 @@
+### What is Marketing Cloud Connect
