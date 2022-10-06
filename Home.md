@@ -1,10 +1,12 @@
-### What Is This Wiki?
+### What Is This Wiki? (Still in Progress)
 
 This wiki hopes to simplify studying for the Marketing Cloud Admin exam. There is so much you could study for this exam and I want to not only make it easier to prepare for, but make it easier for you get the core Marketing Cloud Admin fundamentals so that you can be successful in an MC admin role!  
 
 The only resources outside of this guide I would recommend are the following: 
 1) This [Marketing Cloud Admin Trailmix](https://trailhead.salesforce.com/users/kristinabereza/trailmixes/marketing-cloud-administrator), however, as much as I appreciate them, trailheads are bogged down with tons of useless marketing garbage. I stripped out literally tens of thousands of words from them to make this much more compact guide 
-2) The book [Automating Salesforce Marketing Cloud](https://amzn.to/3rStmUB). It's got a ton of really useful info in it. If you are actually implementing Marketing Cloud, you should read this for sure.
+2) The book [Automating Salesforce Marketing Cloud](https://amzn.to/3rStmUB). It's got a ton of really useful info in it. If you are actually implementing Marketing Cloud, you should read this for sure.  
+
+If you enjoy this wiki and would like to say thank you, feel free to [send a donation here](https://www.paypal.com/donate?business=RNHEF8ZWKKLDG&currency_code=USD)! But no pressure, I really just do this for fun!
 
 ***
 
@@ -24,7 +26,8 @@ The only resources outside of this guide I would recommend are the following:
 11) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/11)-Automation-Studio" target="_blank">Automation Studio</a> 
 12) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/12)-CloudPages" target="_blank">CloudPages</a>  
 13) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/13)-Reporting-and-Analytics-Builder" target="_blank">Reporting and Analytics Builder</a> 
-14) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/14)-Marketing-Cloud-Connect" target="_blank">Marketing Cloud Connect</a>
+14) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/14)-Marketing-Cloud-Connect" target="_blank">Marketing Cloud Connect</a>  
+15) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/15)-Distributed-Marketing" target="_blank">Distributed Marketing</a>  
 
 ***
 
