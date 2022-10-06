@@ -16,7 +16,7 @@ If you enjoy this wiki and would like to say thank you, feel free to [send a don
 1) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/01)-Suggested-Learning-Material-to-Prepare-for-Exam" target="_blank">Suggested Learning Material to Prep for the Exam</a>   
 2) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/02)-Marketing-Cloud-Products-and-their-Buckets" target="_blank">Marketing Cloud Products and their Buckets</a> 
 3) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/03)-Marketing-Cloud-Team-Governance-and-Strategy" target="_blank">Marketing Cloud Team Governance and Strategy</a>
-4) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/04)-Email-Messaging-Best-Practices" target="_blank">The Email Messaging Best Practices</a>
+4) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/04)-Email-Messaging-Best-Practices" target="_blank">Email Messaging Best Practices</a>
 5) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/05)-Marketing-Cloud-Security-and-User-Preferences" target="_blank">Marketing Cloud Security and User Preferences</a>
 6) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/06)-Marketing-Cloud-Setup-(Admin)" target="_blank">Marketing Cloud Setup (Admin)</a>    
 7) <a href="https://github.com/Coding-With-The-Force/Marketing-Cloud-Admin-Exam-Guide/wiki/07)-Marketing-Intelligence-(Datorama)" target="_blank">Marketing Intelligence (Datorama)</a>  
