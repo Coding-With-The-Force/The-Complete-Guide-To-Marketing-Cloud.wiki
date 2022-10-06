@@ -1,6 +1,6 @@
 ### What is Marketing Cloud Connect?  
 
-If you were unaware, Marketing Cloud is technically a completely separate product from Core Salesforce (Sales, Service Cloud, etc). They live in totally separate worlds basically. Marketing Cloud Connect is a really simple way to connect Marketing Cloud to Core Salesforce. It allows you to pull in data from Core SF into Data Extensions, to create new data in Core SF from Journey Builder and more. All you need to do is install [this managed package](https://help.salesforce.com/s/articleView?id=sf.mc_co_install_marketing_cloud_connect.htm&type=5) in Core SF and setup a handful of things will go through below. 
+If you were unaware, Marketing Cloud is technically a completely separate product from Core Salesforce (Sales, Service Cloud, etc). They live in totally separate worlds basically. Marketing Cloud Connect is a really simple way to connect Marketing Cloud to Core Salesforce. It allows you to pull in data from Core SF into Data Extensions, to create new data in Core SF from Journey Builder and more. All you need to do is install [this managed package](https://help.salesforce.com/s/articleView?id=sf.mc_co_install_marketing_cloud_connect.htm&type=5) in Core SF and setup a handful of things we'll go through below. 
 
 The only VERY UNFORTUNATE drawback to Marketing Cloud Connect is that all of its custom functionality in Core SF is ONLY available in SF Classic, not Lightning, lmao so ridiculous...  
 
