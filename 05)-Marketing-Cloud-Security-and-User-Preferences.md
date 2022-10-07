@@ -148,7 +148,7 @@ Wanna find out how to setup keys for SSO? [These docs have you covered](https://
 
 ### SSL Certs  
 
-For all of your CloudPages, Email Tracking Links, Email View as a Web Page, and Portfolio and Content Builder content likely all need SSL Certs in Marketing Cloud, otherwise your customers will likely be presented with an "untrusted site" screen in their web browser when viewing your Marketing Cloud content (You can also get them for Legacy Landing Pages but almost no one is gonna have those).  
+For all of your CloudPages, Email Tracking Links, Email View as a Web Page, and Portfolio and Content Builder content you will want/need SSL Certs in Marketing Cloud. Otherwise your customers will likely be presented with an "untrusted site" screen in their web browser when viewing your Marketing Cloud content (You can also get them for Legacy Landing Pages but almost no one is gonna have those).  
 
 You will want a total of 4 certs, one for each of the areas listed above and they can be acquired either via Marketing Cloud which requires zero work on your end (albeit for a substantial price hike as compared to normal SSL Cert rates), or you can obtain them on your own either by generating them for free using [OpenSSL](https://www.openssl.org/) or by using a 3rd party certificate authority.  
 
