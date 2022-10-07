@@ -90,7 +90,9 @@ Advanced Audit Trail Can Additionally track the below info for 30 days:
 3) Business unit changes  
 4) Changes to content and data for Email Studio, CloudPages, MobilePush, and MobileConnect   
 
-All of this data is made available to you via Automation Studio.   
+All of this data is made available to you via Automation Studio.
+
+For more in depth information about the two versions of audit trail [check out the help doc articles here](https://help.salesforce.com/s/articleView?language=en_US&id=mc_overview_audit_trail.htm&type=5).   
 
 ***
 
