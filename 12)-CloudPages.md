@@ -12,4 +12,10 @@ Many CloudPages that you use will host forms on them (called SMART capture forms
 
 To find out how to admit contacts into a journey [check out this help doc](https://help.salesforce.com/s/articleView?id=sf.mc_jb_use_cloudpages_to_admit_contacts.htm&type=5).  
 
-To figure out how to setup SMART capture forms and use them as a journey event [check out this help doc](https://help.salesforce.com/s/articleView?id=sf.mc_cp_use_a_smart_capture_form_as_a_journey_builder_entry_event.htm&type=5) 
+To figure out how to setup SMART capture forms and use them as a journey event [check out this help doc](https://help.salesforce.com/s/articleView?id=sf.mc_cp_use_a_smart_capture_form_as_a_journey_builder_entry_event.htm&type=5)  
+
+***
+
+### CloudPages Security Best Practices  
+
+For a list of security best practices to adhere to when building CloudPages [check out this doc](https://help.salesforce.com/s/articleView?id=sf.mc_cp_cloud_pages_security_best_practices.htm&type=5)
