@@ -17,6 +17,9 @@ When setting up your Marketing Cloud instance, you can setup some basic security
 9) Send Password Change Confirmation Email | Enable  
 10) Enable Audit Logging Data Collection | Enable  
 
+Additionally, _**you should NEVER**_ store information like Social Security, passport, driver's license, or other identification numbers issued by governments,
+Credit card, debit card, bank account, or other financial account numbers. Marketing Cloud was not built to store this data, nor will it ever be necessary to send in a marketing focused email. DO NOT PULL THAT DATA INTO MC! 
+
 [You can check out the SF MC Security Suggestions in more detail here](https://help.salesforce.com/s/articleView?id=sf.mc_overview_security_settings.htm&type=5) 
 
 ***
