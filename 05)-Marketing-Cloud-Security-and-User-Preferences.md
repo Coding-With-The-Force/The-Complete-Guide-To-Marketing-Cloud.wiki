@@ -70,5 +70,49 @@ More instructions on how to set this up [in the help docs here](https://help.sal
 
 Every user can adjust their individual Marketing Cloud preferences, to do so you just need to click your username in the top right corner of the screen and click the "Cloud Preference" link in the drop down list that appears under your username. Once you are redirected, make sure that the "User Settings" tab at the top left is selected. This area will allow users to edit their display name, replay email address, time zone, culture code, etc.  
 
-In "Cloud Preference" area there is also a "Default Login Preference" tab at the top of the screen. If you would like to change the default app that marketing cloud loads for you on login, you can do so here. 
+In "Cloud Preference" area there is also a "Default Login Preference" tab at the top of the screen. If you would like to change the default app that marketing cloud loads for you on login, you can do so here.  
+
+***
+
+### Audit Trail and Advanced Audit Trail  
+
+The Audit Trail product/feature in Marketing Cloud allows admins to track user actions. There are two version of Audit trail, basic and advanced, you can see the differences below:
+
+Basic Audit Trail Can Track the Following Info for up to 30 days (Also available in the Advanced Version):  
+1) User Authentication  
+2) IP Addresses  
+3) Changes to users, roles, and user permissions  
+4) Changes to Security Settings, such as logins, password changes and logouts  
+
+Advanced Audit Trail Can Additionally track the below info for 30 days:  
+1) Changes to user agents  
+2) Session Ids changes 
+3) Business unit changes  
+4) Changes to content and data for Email Studio, CloudPages, MobilePush, and MobileConnect   
+
+All of this data is made available to you via Automation Studio.   
+
+***
+
+### Data at Rest Encryption  
+
+Data at Rest in encryption can protect your data from being stolen. If someone somehow stole the drive your data was sitting on, they would have no way of reading the data unless they had the key to decrypt that data. So malicious third parties will have a difficult time taking your data even if it's right in their hands. Below are a handful of important facts about this features:  
+
+1) It uses AES256 encryption  
+2) It is a paid feature you have to get an account rep to enable  
+3) It does not work for Predictive Intelligence, Audience Builder or Social Studio  
+4) It does not provide encryption in transit capabilities  
+
+[You can read more about this feature here](https://help.salesforce.com/s/articleView?id=sf.mc_overview_data_encryption.htm&type=5&language=en_US)  
+
+***
+
+### Marketing Cloud Shield  
+
+This product is really just a bundling of two products, Data at Rest Encryption and the Advanced Audit Trail product. The encryption works the exact same as the Data at Rest Encryption product (outlined in the section above) and the Advanced Audit Trail works exactly the same as well (also outlined above).  
+
+If you wanna read more about Marketing Cloud Shield, you do so by visiting [this help doc article](https://help.salesforce.com/s/articleView?id=sf.mc_overview_mc_shield.htm&type=5&language=en_US).  
+
+
+
 
