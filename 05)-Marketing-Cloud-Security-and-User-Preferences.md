@@ -118,6 +118,28 @@ This product is really just a bundling of two products, Data at Rest Encryption 
 
 If you wanna read more about Marketing Cloud Shield, you do so by visiting [this help doc article](https://help.salesforce.com/s/articleView?id=sf.mc_overview_mc_shield.htm&type=5&language=en_US).  
 
+***  
 
+### Generating Encryption Keys (for SSO, JWT values, and more)  
 
+To create keys to encrypt your data, you'll go to Setup -> Data Management -> Key Management. There you will be able to select the encryption type you'd like to use and setup your keys to encrypt and decrypt your data.
 
+Here are some common examples of when you will want to use encryption keys in MC:  
+1) For SSO (Okta, Ping Identity, etc) you'll want to setup an SSO Metadata key.   
+2) To encrypts JWT's in custom activites created for Journey Builder you will use Salt keys. This will keep your integration/connection a bit more secure.   
+3) You can specify an encryption key to use when sending a file via FTP. To protect it in transit.  
+4) You can encrypt and decrypt data in transit using AMPscript when sending data. An example is below.  
+
+AMPscript Key Usage Example:  
+
+```
+%%[
+     SET @encData=EncryptSymmetric("ExampleData", "AES", "passwordExternalKey", @null, "saltExternalKey", @null, "IVExternalKey", @null)
+     SET @clearData=DecryptSymmetric(@encData, "AES", "passwordExternalKey", @null, "saltExternalKey", @null, "IVExternalKey", @null)
+]%%
+```   
+
+For more info on creating encryption keys [check out the help doc here](https://help.salesforce.com/s/articleView?id=sf.mc_overview_create_a_key.htm&type=5)  
+To learn more about encrypting data during file transfers [check out this help doc](https://help.salesforce.com/s/articleView?id=sf.mc_overview_use_a_created_key_with_file_transfer_activities.htm&type=5)  
+If you would like to encode your custom activities [check out these dev docs](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/encode-custom-activities-using-jwt.html)  
+Wanna find out how to setup keys for SSO? [These docs have you covered](https://help.salesforce.com/s/articleView?id=sf.mc_overview_single_sign_on_authentication_via_saml_2.htm&type=5)
