@@ -142,4 +142,8 @@ AMPscript Key Usage Example:
 For more info on creating encryption keys [check out the help doc here](https://help.salesforce.com/s/articleView?id=sf.mc_overview_create_a_key.htm&type=5)  
 To learn more about encrypting data during file transfers [check out this help doc](https://help.salesforce.com/s/articleView?id=sf.mc_overview_use_a_created_key_with_file_transfer_activities.htm&type=5)  
 If you would like to encode your custom activities [check out these dev docs](https://developer.salesforce.com/docs/marketing/marketing-cloud/guide/encode-custom-activities-using-jwt.html)  
-Wanna find out how to setup keys for SSO? [These docs have you covered](https://help.salesforce.com/s/articleView?id=sf.mc_overview_single_sign_on_authentication_via_saml_2.htm&type=5)
+Wanna find out how to setup keys for SSO? [These docs have you covered](https://help.salesforce.com/s/articleView?id=sf.mc_overview_single_sign_on_authentication_via_saml_2.htm&type=5)  
+
+***  
+
+### SSL Certs
