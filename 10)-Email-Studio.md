@@ -7,7 +7,11 @@ Email Studio is where you'll be doing a good deal of your work in Marketing Clou
 3) It's where you will setup your Audiences, Lists, and Suppression Lists  
 4) It's where you will setup Interactions via triggered content sends, user initiated sends, etc.  
 5) Email Studio is where you can conduct A/B Testing  
-6) You can also view all the data on your email sends and reports on your email sends here  
+6) You can also view all the data on your email sends and reports on your email sends here   
+
+A look at Email Studio and its interface is below:  
+
+![Email Studio Interface](https://github.com/Coding-With-The-Force/The-Complete-Guide-To-Marketing-Cloud/blob/main/images/EmailStudio.JPG)
 
 ***
 
@@ -15,7 +19,30 @@ Email Studio is where you'll be doing a good deal of your work in Marketing Clou
 
 I could go in great detail here, but [this help article basically explains it all.](https://help.salesforce.com/s/articleView?id=sf.mc_es_get_started_checklist_for_email_studio.htm&type=5) Make sure to check it out and follow the suggestions in it!  
 
-***  
+***
+
+### Subscribers
+
+Subscribers are essentially and Contact (or contact equivalent) that you have sent an email communication to or have been added to a list. Subscribers can be added or viewed in Email Studio in the "Subscribers" tab. 
+
+The "All Subscribers" List that is available to you by default in MC can show you the following information about everyone you've ever sent to:  
+
+1) Subscriber Status - View which subscriber is active, unsubscribed, held, or inactive.  
+2) Subscriber Key - See each subscriber’s unique identifier in Marketing Cloud.  
+3) Profile Attributes - Input relevant information about the subscriber.  
+4) Preference Attributes - Know what kind of communication the subscriber prefers.  
+
+***
+
+### Lists
+
+*** 
+
+### Data Extensions  
+
+Data Extensions are essentially database tables that hold data (in fields) about your contacts. 
+
+*** 
 
 ### Email Tracking  
 
