@@ -5,6 +5,7 @@ This wiki hopes to simplify the process of learning about Marketing Cloud so tha
 The only resources outside of this guide I would recommend are the following: 
 1) This [Marketing Cloud Admin Trailmix](https://trailhead.salesforce.com/users/kristinabereza/trailmixes/marketing-cloud-administrator), however, as much as I appreciate them, trailheads are bogged down with tons of useless marketing garbage. I stripped out literally tens of thousands of words from them to make this much more compact guide 
 2) The book [Automating Salesforce Marketing Cloud](https://amzn.to/3rStmUB). It's got a ton of really useful info in it. If you are actually implementing Marketing Cloud, you should read this for sure.  
+3) If you like video tutorials (like me) the best place I've found for marketing cloud (and pardot) tutorials is [Datarati - Implementation Guru](https://www.youtube.com/c/ImplementationGuru). 
 
 If you enjoy this wiki and would like to say thank you, feel free to [send a donation here](https://www.paypal.com/donate?business=RNHEF8ZWKKLDG&currency_code=USD)! But no pressure, I really just do this for fun!
 
