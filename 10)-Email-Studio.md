@@ -1,3 +1,16 @@
+### What is Email Studio  
+
+Email Studio is where you'll be doing a good deal of your work in Marketing Cloud. Email Studio is where you will primarily do all of the tasks listed below:  
+
+1) It's where you will build your content, whether it's email or not, via the "Content" tab which will take you to "Content Builder".  
+2) It's where you will create data extensions to pull in your contact/subscriber records (or whatever data is relevant)  
+3) It's where you will setup your Audiences, Lists, and Suppression Lists  
+4) It's where you will setup Interactions via triggered content sends, user initiated sends, etc.  
+5) Email Studio is where you can conduct A/B Testing  
+6) You can also view all the data on your email sends and reports on your email sends here  
+
+***
+
 ### Preparing Your Account for Email Sends  
 
 I could go in great detail here, but [this help article basically explains it all.](https://help.salesforce.com/s/articleView?id=sf.mc_es_get_started_checklist_for_email_studio.htm&type=5) Make sure to check it out and follow the suggestions in it!  
