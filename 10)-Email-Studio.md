@@ -44,6 +44,24 @@ Data Extensions are essentially database tables that hold data (in fields) about
 
 *** 
 
+### Content Builder  
+
+**What is Content Builder?**  
+
+Content Builder is where you'll create and upload all of the content that you will use for content sends (whether they are email based or not). You can build emails here, social content, upload images to use in your content you create and a ton more.   
+
+**Organizing Content In Folders and with Tags**  
+
+Content Builder can become a heaping mess that is borderline impossible to sift through unless you stay on top of organizing your content with tags and folders.  
+
+You can create new folders to organize your content in by hovering over an existing folder in Content Builder and right clicking it. When you right click a folder, a set of actions is presented to you and one of them is to "Create Folder" click this and you will be able to create a new folder. You can see an example below:  
+
+![Content Builder New Folder Example](https://github.com/Coding-With-The-Force/The-Complete-Guide-To-Marketing-Cloud/blob/main/images/CreateNewFolderES.JPG)  
+
+The next best way to organize content is through meaningful tagging of your content. To tag your content, in content builder, check the boxes next to the content you would like to tag and then hit the "Tags" button in the top right. This will present a tags panel to you where you can add and remove tags on the content you have selected.  
+
+***
+
 ### Email Tracking  
 
 When you're in Email Studio, there should be a "Tracking" tab up on the top tab bar. If you hover over that tab you should see a drop down with a link that says "Sends". Click that "Sends" link so that you can check out the tracking on your email sends. Next you'll want to click an email to take a look at how your consumers interacted with that email. You can view things like unique opens, unique clicks, unsubscribes, delivery rate, forwards, and what links were clicked.  
