@@ -60,7 +60,19 @@ You can create new folders to organize your content in by hovering over an exist
 
 The next best way to organize content is through meaningful tagging of your content. To tag your content, in content builder, check the boxes next to the content you would like to tag and then hit the "Tags" button in the top right. This will present a tags panel to you where you can add and remove tags on the content you have selected. A highlighted example is below:
 
-![Email Studio Tags](https://github.com/Coding-With-The-Force/The-Complete-Guide-To-Marketing-Cloud/blob/main/images/ESTags.JPG)
+![Email Studio Tags](https://github.com/Coding-With-The-Force/The-Complete-Guide-To-Marketing-Cloud/blob/main/images/ESTags.JPG)  
+
+***
+
+### Email Templates  
+
+Email templates are an easy way to make re-usable email designs that people can use for tons of emails. Think of it as an empty canvas (or maybe not so empty in some places) or maybe like a web page that just has a ton of pre-defined divs to place content into. It can also be a completely hard-coded non flexible email, but that's less fun and less useful. 
+
+You have two options when creating email templates "Paste HTML" or "From Existing Template". If you're not migrating from another email provider I would just suggest using the "From Existing Template" option. This allows you to pick from a huge library of really well designed templates that Salesforce provides you.  
+
+If you are migrating from another email provider, the "Paste HTML" option makes the transition a little bit easier, though there are a handful of small things you'll have to change. You'll need to wrap your content areas in content block identifier, place a pixel tracker in the html and you'll need to add in a link to your profile center so that subscribers can opt out of email communications if they'd like to. No worries though, there are pre-made code snippets that make this whole process super simple. 
+
+The best tutorial I've found over email templates [is the following video tutorial here](https://www.youtube.com/watch?v=RVvVLvcSBMM), it's well worth the watch.
 
 ***
 
