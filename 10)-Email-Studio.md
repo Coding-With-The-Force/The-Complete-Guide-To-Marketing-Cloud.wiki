@@ -58,7 +58,9 @@ You can create new folders to organize your content in by hovering over an exist
 
 ![Content Builder New Folder Example](https://github.com/Coding-With-The-Force/The-Complete-Guide-To-Marketing-Cloud/blob/main/images/CreateNewFolderES.JPG)  
 
-The next best way to organize content is through meaningful tagging of your content. To tag your content, in content builder, check the boxes next to the content you would like to tag and then hit the "Tags" button in the top right. This will present a tags panel to you where you can add and remove tags on the content you have selected.  
+The next best way to organize content is through meaningful tagging of your content. To tag your content, in content builder, check the boxes next to the content you would like to tag and then hit the "Tags" button in the top right. This will present a tags panel to you where you can add and remove tags on the content you have selected. A highlighted example is below:
+
+![Email Studio Tags](https://github.com/Coding-With-The-Force/The-Complete-Guide-To-Marketing-Cloud/blob/main/images/ESTags.JPG)
 
 ***
 
